@@ -830,7 +830,7 @@ section{
     }
 }
 /*medium screen + tablet*/
-@media (max-width:1000px){
+@media (max-width:1200px){
     .navbar a{
         margin-left: 20px;
     }
